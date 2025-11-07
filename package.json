@@ -1,0 +1,29 @@
+{
+  "name": "soon-token",
+  "version": "1.0.0",
+  "description": "SOON Token Contract on Base Network",
+  "main": "index.js",
+  "scripts": {
+    "compile": "truffle compile",
+    "test": "truffle test",
+    "deploy:base": "truffle migrate --network base",
+    "verify": "truffle run verify SOON --network base"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.8.0"
+  },
+  "devDependencies": {
+    "truffle": "^5.8.0",
+    "@truffle/hdwallet-provider": "^2.1.0"
+  },
+  "keywords": [
+    "ethereum",
+    "solidity",
+    "erc20",
+    "token",
+    "base",
+    "soon"
+  ],
+  "author": "Decoded from bytecode",
+  "license": "MIT"
+}
